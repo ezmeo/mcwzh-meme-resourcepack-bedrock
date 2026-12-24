@@ -15,7 +15,7 @@
 
 无论您是在Java版梗体中文提交议题（Issue）/拉取请求（Pull Request），还是直接进行提交的，都请在基岩版梗体中文进行一遍与其目的一致的操作。
 
-请善用文字编辑器的搜索功能，找到基岩版梗体中文的语言文件（[`zh_ME.lang`](\meme_resourcepack\texts\zh_ME.lang)）中相应的字符串，将字符串内容更改至您提交至Java版梗体中文的语言文件（[`zh_meme.json`](https://github.com/Teahouse-Studios/mcwzh-meme-resourcepack/blob/master/assets/minecraft/lang/zh_meme.json)）的内容相一致即可完成同步。
+请善用文字编辑器的搜索功能，找到基岩版梗体中文的语言文件（[`zh_ME.lang`](modules/meme_resourcepack/texts/zh_ME.lang)）中相应的字符串，将字符串内容更改至您提交至Java版梗体中文的语言文件（[`zh_meme.json`](https://github.com/Teahouse-Studios/mcwzh-meme-resourcepack/blob/master/assets/minecraft/lang/zh_meme.json)）的内容相一致即可完成同步。
 
 反之亦然。
 
@@ -23,9 +23,9 @@
 
 通过Git可以查找到Java版梗体中文每一次的提交记录，可以清晰地看到更新的内容。
 
-请善用文字编辑器的搜索功能，找到基岩版梗体中文的语言文件（[`zh_ME.lang`](\meme_resourcepack\texts\zh_ME.lang)）中对应的未同步内容。
+请善用文字编辑器的搜索功能，找到基岩版梗体中文的语言文件（[`zh_ME.lang`](modules/meme_resourcepack/texts/zh_ME.lang)）中对应的未同步内容。
 
-接下来，找到基岩版语言文件（[`zh_ME.lang`](\meme_resourcepack\texts\zh_ME.lang)）中的相同字符串，将字符串内容更改至与Java版梗体中文的语言文件（[`zh_meme.json`](https://github.com/Teahouse-Studios/mcwzh-meme-resourcepack/blob/master/assets/minecraft/lang/zh_meme.json)）一致即可完成同步。
+接下来，找到基岩版语言文件（[`zh_ME.lang`](modules/meme_resourcepack/texts/zh_ME.lang)）中的相同字符串，将字符串内容更改至与Java版梗体中文的语言文件（[`zh_meme.json`](https://github.com/Teahouse-Studios/mcwzh-meme-resourcepack/blob/master/assets/minecraft/lang/zh_meme.json)）一致即可完成同步。
 
 反之亦然（尽管这是完全不可能的）。
 
@@ -35,7 +35,7 @@
 
 例如，Java版的OptiFine相关内容无法同步至基岩版（如[`BUGJUMP`](https://github.com/Teahouse-Studios/mcwzh-meme-resourcepack/blob/master/modules/BUGJUMP)），那就无需同步。
 
-同理，基岩版的湖人蓝色UI模块（[`blue_ui`](\modules\blue_ui)）无法同步至Java版，也无需同步。
+同理，基岩版的湖人蓝色UI模块（[`blue_ui`](https://github.com/Teahouse-Studios/mcwzh-meme-resourcepack-bedrock/tree/6176407dc170c393c819ae343f0141a7f6ed9220/modules/blue_ui)）无法同步至Java版，也无需同步。
 
 ## 与基岩版译名修正保持同步
 
@@ -47,7 +47,7 @@
 
 ### 同步译名修正
 
-梗体中文附带了一份译名修正（[`zh_CN.lang`](\meme_resourcepack\texts\zh_CN.lang)），只要从原仓库复制粘贴过来即可。
+梗体中文附带了一份译名修正（[`zh_CN.lang`](modules/meme_resourcepack/texts/zh_CN.lang)），只要从原仓库复制粘贴过来即可。
 
 请记住第二行不要删去：
 

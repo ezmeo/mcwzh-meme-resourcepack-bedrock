@@ -1,8 +1,8 @@
-const { ModuleParser, BedrockPackBuilder } = require('memepack-builder')
-const { writeFileSync, existsSync, mkdirSync } = require('fs')
-const { resolve } = require('path')
-const glob = require('glob')
-const PACK_VERSION = '1.9.0'
+import { ModuleParser, BedrockPackBuilder } from 'memepack-builder'
+import { writeFileSync, existsSync, mkdirSync } from 'fs'
+import { resolve } from 'path'
+// import glob from 'glob'
+const PACK_VERSION = '1.9.0.1'
 
 const preset_args = [
   {

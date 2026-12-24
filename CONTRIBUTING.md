@@ -22,4 +22,4 @@
 
 Java版和基岩版的梗体中文内容应实时进行同步。
 
-详见 [`PARITY.md`](/PARITY.md) 以获取更多信息。
+详见 [`PARITY.md`](PARITY.md) 以获取更多信息。
